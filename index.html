@@ -208,5 +208,31 @@
         </div>        
     </div>        
 
+    <script src="https://cdn.smrt-content.com/assets/1004/js/jquery.min.js"></script>
+    <script src="https://cdn.smrt-content.com/assets/1004/js/device.min.js"></script>
+    <script src="https://cdn.smrt-content.com/assets/1004/js/custom.js"></script>
+    <script src="https://cdn.smrt-content.com/assets/1004/js/backoffer.js"></script>
+
+    <script type="text/javascript">
+        function nextStep() {
+            document.getElementById('step-1').style.display = 'none';
+            document.getElementById('step-2').style.display = 'block';
+        }
+    </script>
+
+
+<!-- 'Omalla vastuullasi on ilmoittaa blogin lukijoille blogissa käytettävistä evästeistä ja kerättävistä tiedoista. Blogger laatii käyttöösi perusilmoituksen, jota voit muokata tai jonka voit korvata omalla ilmoituksellasi. Katso lisätietoja osoitteesta http://www.blogger.com/go/cookiechoices.' -->
+<script src="/js/cookienotice.js" defer></script>
+<script>
+  document.addEventListener('DOMContentLoaded', function(event) {
+    window.cookieChoices && cookieChoices.showCookieConsentBar && cookieChoices.showCookieConsentBar(
+        (window.cookieOptions && cookieOptions.msg) || 'Tällä sivustolla käytetään Googlen evästeitä palveluiden toimittamiseen ja liikenteen analysoimiseen. IP-osoitteesi ja käyttäjäagenttisi jaetaan Googlelle. Google saa myös suorituskyky‑ ja suojaustiedot, joiden avulla voidaan varmistaa laadukkaat palvelut, luoda käyttäjätilastoja, havaita väärinkäyttöä sekä reagoida siihen.',
+        (window.cookieOptions && cookieOptions.close) || 'Selvä',
+        (window.cookieOptions && cookieOptions.learn) || 'Lisätietoja',
+        (window.cookieOptions && cookieOptions.link) || 'https://www.blogger.com/go/blogspot-cookies');
+  });
+</script>
+
+
 </body>
 </html>
